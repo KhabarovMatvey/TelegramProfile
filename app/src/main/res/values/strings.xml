@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Telegram Profile</string>
+    <string name="profile_name">Steve</string>
+    <string name="profile_status">был в сети в 17:11</string>
+    <string name="profile_info">Рублю деревья руками с 2009 года</string>
+    <string name="avatar_description">Аватар пользователя</string>
+    <string name="message_description">Написать сообщение</string>
+    <string name="message_toast">Кнопка нажата</string>
+</resources>
